@@ -1,0 +1,33 @@
+/* Google customer reviews — isolated styles for the Habibi website. */
+.hab-reviews{padding:64px 0;background:var(--paper,#f4f1eb);color:#14171b;border-top:1px solid #dedad2;scroll-margin-top:100px}
+.hab-reviews-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.hab-reviews-heading h2{font-size:clamp(1.9rem,4vw,3rem);margin:0 0 8px;line-height:1.13}
+.hab-review-rating{display:flex;gap:9px;align-items:center;flex-wrap:wrap;color:#59616a;margin:0;font-size:.92rem}
+.hab-review-rating strong{color:#17191e;font-size:1.35rem}
+.hab-review-stars{color:#9c6900;letter-spacing:1.5px;white-space:nowrap;font-size:1.13rem;line-height:1.2}
+.hab-review-link{font-weight:800;color:#a51320;text-decoration:underline;text-underline-offset:3px;font-size:.9rem}
+.hab-review-viewport{display:flex;align-items:stretch;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#c6bbb1 transparent;padding:3px 2px 14px;overscroll-behavior-inline:contain}
+.hab-review-card{scroll-snap-align:start;flex:0 0 calc((100% - 32px)/3);min-width:0;min-height:224px;background:#fff;border:1px solid #dedad2;border-radius:18px;padding:20px;box-shadow:0 4px 12px rgba(10,12,15,.05);overflow-wrap:anywhere}
+.hab-review-person{display:flex;align-items:center;gap:11px;margin-bottom:13px}
+.hab-review-person h3{font-size:1rem;letter-spacing:0;line-height:1.25;margin:0;font-weight:800;color:#15171c}
+.hab-review-person time{font-size:.78rem;color:#626a74}
+.hab-review-avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;position:relative;overflow:hidden;flex:none;background:#f3dfe1;color:#a51320;font-size:.85rem;font-weight:900}
+.hab-review-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;background:#f3dfe1}
+.hab-review-avatar img[hidden]{display:none}
+.hab-review-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:11px}
+.hab-review-source{font-size:.76rem;color:#626a74}
+.hab-review-copy p{margin:0;font-size:.91rem;line-height:1.55;color:#373d46;white-space:pre-line}
+.hab-review-details summary{margin-top:8px;color:#a51320;font-weight:800;font-size:.84rem;cursor:pointer}
+.hab-review-details[open] p{margin-top:8px}
+.hab-review-copy:has(details[open]) .hab-review-preview{display:none}
+.hab-review-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:8px;flex-wrap:wrap}
+.hab-review-controls[hidden]{display:none}
+.hab-review-controls button{cursor:pointer;background:#fff;border:1px solid #cfc8bd;border-radius:999px;color:#17191e;font-weight:800;min-height:44px;padding:0 14px}
+.hab-review-controls .hab-review-prev,.hab-review-controls .hab-review-next{font-size:1.5rem;min-width:44px;line-height:1}
+.hab-review-controls button:hover{border-color:#a51320;color:#a51320}
+.hab-review-controls button:focus-visible,.hab-review-viewport:focus-visible,.hab-review-details summary:focus-visible,.hab-review-link:focus-visible{outline:3px solid #b61f2b;outline-offset:3px}
+.hab-review-position{font-size:.84rem;color:#626a74}
+.hab-review-pause{font-size:.81rem}
+@media(max-width:900px){.hab-review-card{flex-basis:calc((100% - 16px)/2)}}
+@media(max-width:600px){.hab-reviews{padding:44px 0}.hab-review-card{flex-basis:100%;padding:18px;min-height:210px}.hab-review-controls{gap:8px}}
+@media(prefers-reduced-motion:reduce){.hab-review-viewport{scroll-behavior:auto}}
